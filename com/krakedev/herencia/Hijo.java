@@ -18,6 +18,11 @@ public class Hijo extends Padre {
 				
 	}
 	
+	public void ahorrar(double monto) {
+		setTotalAhorrado(monto * 0.5);
+		
+	}
+	
 	
 		
 
