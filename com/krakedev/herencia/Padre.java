@@ -4,6 +4,7 @@ public class Padre {
 	
 	private int defectos;
 	private int virtudes;
+	private double totalAhorrado;
 	
 //	@Override
 //	public String toString() {
@@ -24,7 +25,13 @@ public class Padre {
 	
 	@Override
 	public String toString() {
-		return "Hola";
+		return "Defectos: " + getDefectos() + " Virtudes: " + getVirtudes() + " Total Ahorrado " + totalAhorrado;
+				
+	}
+	
+	public void ahorrar(double monto) {
+		
+		totalAhorrado += monto;
 	}
 	
 	
@@ -43,6 +50,15 @@ public class Padre {
 		this.virtudes = virtudes;
 	}
 	
+	public double getTotalAhorrado() {
+		return totalAhorrado;
+	}
+
+	public void setTotalAhorrado(double totalAhorrado) {
+		this.totalAhorrado = totalAhorrado;
+	}
+	
+
 	public void imprimir() {
 		
 	System.out.println("Virtudes: " + virtudes);
