@@ -7,7 +7,7 @@ public class TestPrivado {
 		
 		// TODO Auto-generated method stub
 
-		Hija hija = new Hija(0, 0);
+		Hija hija = new Hija(0, 0, null);
 		
 		hija.guardarSecreto();
 		
